@@ -1,11 +1,11 @@
-# مكتبة z3c_relationfield للغة APL
+# مكتبة z3c للغة APL
 
-مكتبة z3c_relationfield للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `z3c`.
+مكتبة z3c للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `z3c`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل z3c_relationfield
+عمار مكتبة تحميل z3c
 ```
 
 أو من داخل مشروعك:
