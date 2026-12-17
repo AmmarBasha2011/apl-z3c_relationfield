@@ -1,0 +1,20 @@
+{
+  "name": "z3c_relationfield",
+  "package": "z3c-relationfield",
+  "version": "1.0.0",
+  "title": "مكتبة z3c_relationfield للغة APL",
+  "description": "مكتبة z3c_relationfield للغة APL. كلمات عربية للغة APL تلف حزمة z3c.",
+  "entry": "z3c_relationfield_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "z3c-relationfield"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "z3c_relationfield"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-z3c_relationfield"
+}
